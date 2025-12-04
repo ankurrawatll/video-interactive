@@ -311,7 +311,7 @@ export default function VideoPlayer({ lesson, onBack }: VideoPlayerProps) {
         {/* Progress Indicator */}
         <div className="mt-6">
           <div className="flex gap-2 justify-center">
-            {lesson.timestamps.map((ts, idx) => (
+            {lesson.timestamps.map((_, idx) => (
               <div
                 key={idx}
                 className={`h-2 flex-1 rounded-full transition-all ${
